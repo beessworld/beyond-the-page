@@ -1,0 +1,17 @@
+<svg viewBox="0 0 620 345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Restaurant floor plan">
+<rect x="8" y="8" width="604" height="328" rx="22" fill="#fff3db" stroke="#252525" stroke-width="7"/>
+<g stroke="#252525" stroke-width="3">
+<rect x="27" y="25" width="144" height="62" rx="8" fill="#718b78"/>
+<rect x="185" y="25" width="407" height="62" rx="8" fill="#343e68"/>
+<rect x="239" y="103" width="167" height="52" rx="8" fill="#da291c"/>
+<rect x="421" y="103" width="171" height="52" rx="8" fill="#da291c"/>
+<rect x="28" y="109" width="162" height="143" rx="9" fill="#ffc72c"/>
+<rect x="477" y="176" width="115" height="59" rx="9" fill="#ffc72c"/>
+<rect x="388" y="294" width="158" height="30" rx="9" fill="#fff3db"/>
+<path d="M466 287v-88q0-31-29-32H381q-94 0-141 59l-35 35" fill="none" stroke="#343e68" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 12"/>
+</g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17">
+<text x="99" y="63" fill="#252525">WASHROOM</text><text x="390" y="63" fill="#fff3db">KITCHEN AND MENU BOARDS</text>
+<text x="322" y="135" fill="#fff3db">ORDER &amp; PAY</text><text x="506" y="135" fill="#fff3db">PICKUP</text>
+<text x="108" y="184" fill="#252525">SEATING</text><text x="535" y="211" fill="#252525">KIOSKS</text><text x="467" y="315" fill="#252525">ENTRANCE / EXIT</text>
+</g></svg>

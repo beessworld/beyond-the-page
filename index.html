@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff3db">
+<meta name="description" content="An interactive miniature restaurant exploring the design behind an everyday experience.">
+<title>Beyond the Page | McDonald’s Design Study</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/"}}</script>
+</head>
+<body>
+<header class="mast"><a class="wordmark" href="#home" aria-label="Beyond the Page home"><span class="mark">M</span><span>BEYOND<br>THE PAGE<span class="red">.</span></span></a><nav aria-label="Experiences"><button data-mode="explore">Explore</button><button data-mode="journey">Customer Journey</button><button data-mode="strategy">Change Strategy</button><button data-mode="brand">Make It Your Own</button></nav><span class="edition">THE RESTAURANT EDITION</span></header>
+<main id="layout" data-mode="home">
+<section class="intro"><div class="eyebrow"><span></span> AN INTERACTIVE DESIGN STUDY</div><h1>BEYOND<br>THE PAGE<span class="red">.</span></h1><p>You’ve read about the strategies.<br>Now step inside them.</p><div class="intro-actions"><button data-mode="explore">Explore the Restaurant</button><button data-mode="journey">Follow the Customer</button><button data-mode="strategy">Change the Strategy</button></div></section>
+<section id="view" aria-label="Interactive restaurant model"><div class="view-label"><i></i> <span id="view-name">THE MINIATURE RESTAURANT</span></div><div id="stage"></div><div id="pins"></div><div id="loading" role="status">Assembling the miniature…</div><div id="fallback" hidden><img src="./floor-plan.svg" alt="Illustrated restaurant floor plan"><p>Interactive 3D is unavailable. Use the floor plan and the written exhibits to explore the restaurant.</p></div><div id="camera" class="camera" aria-label="Camera controls"><button data-camera="out" aria-label="Zoom out">−</button><button data-camera="in" aria-label="Zoom in">+</button><button data-camera="left" aria-label="Rotate left">↶</button><button data-camera="right" aria-label="Rotate right">↷</button><button data-camera="top">Floor plan</button><button data-camera="reset">Reset view</button></div></section>
+<aside id="sheet" hidden><div class="sheet-top"><span id="sheet-label" class="eyebrow"></span><button id="sheet-toggle" aria-controls="panel" aria-expanded="true">Collapse</button></div><div id="panel"></div></aside>
+</main>
+<footer><span>BEYOND THE PAGE <b>✳</b> MCDONALD’S DESIGN STUDY</span><span id="hint">Rotate, zoom and discover the design decisions behind an everyday experience.</span></footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
